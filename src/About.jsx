@@ -124,7 +124,7 @@ export default function About() {
                   <a href="https://www.perseus.tufts.edu/" target="_blank" rel="noreferrer">Perseus</a>{' '}
                   Greek lexicon and to{' '}
                   <a href="https://logeion.uchicago.edu/" target="_blank" rel="noreferrer">Logeion</a>.
-                  Ancient Egyptian etymologies were aligned to Coptic TLA entries by TLA / Simon D. Schweitzer. Additional word forms derived from Crum's dictionary were graciously contributed from Randy Komforty's <a href="https://coptic.wiki/">Coptic Wiki</a> and processed by <a href="https://remnqymi.com/">ⲣⲉⲙⲛ̀Ⲭⲏⲙⲓ</a> before being semi-automatically aligned to the TLA's lemma identifiers.
+                  Ancient Egyptian etymologies were aligned to Coptic TLA entries by TLA / Simon D. Schweitzer. Additional word forms derived from Crum's dictionary were graciously contributed from Randy Komforty's <a href="https://coptic.wiki/">CopticWiki</a> and processed by <a href="https://remnqymi.com/">ⲣⲉⲙⲛ̀Ⲭⲏⲙⲓ</a> before being semi-automatically aligned to the TLA's lemma identifiers.
                 </p>
 
                 <h3>Projects</h3>
