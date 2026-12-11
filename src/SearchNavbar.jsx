@@ -304,7 +304,7 @@ export default function SearchNavbar({
             type="text"
             style={{ 
               fontFamily: 'antinoouRegular', 
-              minWidth: '225px',
+              minWidth: '200px',
               width: '100%' // 3. The input just takes up whatever space the group gives it
             }}
             className="form-control"
